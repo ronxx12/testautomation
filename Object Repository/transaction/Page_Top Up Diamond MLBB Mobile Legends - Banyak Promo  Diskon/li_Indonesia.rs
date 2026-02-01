@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Indonesia</name>
+   <tag></tag>
+   <elementGuidId>414af363-3181-4e52-9d40-66d0cb9607a2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@id = 'select2-select2-region-result-dwgb-id' and (text() = ' 
+            Indonesia
+        ' or . = ' 
+            Indonesia
+        ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>729b3e77-3a3c-4540-81fd-6a02f4103bcc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>select2-results__option select2-results__option--selectable select2-results__option--selected select2-results__option--highlighted</value>
+      <webElementGuid>4f178f83-0ea1-4c99-82a5-72753d1980f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>select2-select2-region-result-dwgb-id</value>
+      <webElementGuid>3bae6146-8b98-4d58-964e-1287ad73e67d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>54b67801-bedd-4fd9-9e6c-e173937df0a0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-select2-id</name>
+      <type>Main</type>
+      <value>select2-data-select2-select2-region-result-dwgb-id</value>
+      <webElementGuid>6aafb5ed-dbd8-4891-a03d-aa9948e4ed60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>5facfd9f-523a-4528-a9f5-c1c8e84a9b51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> 
+            Indonesia
+        </value>
+      <webElementGuid>a5369df8-d90d-4e43-8612-5b92fe47f939</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/span[@class=&quot;select2-container select2-container--default select2-container--open&quot;]/span[@class=&quot;select2-dropdown select2-dropdown--below&quot;]/span[@class=&quot;select2-results&quot;]/ul[@id=&quot;select2-select2-region-results&quot;]/li[@id=&quot;select2-select2-region-result-dwgb-id&quot;]</value>
+      <webElementGuid>d441738c-052c-422d-941a-d2e109b98977</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@id = 'select2-select2-region-result-dwgb-id' and (text() = ' 
+            Indonesia
+        ' or . = ' 
+            Indonesia
+        ')]</value>
+      <webElementGuid>acece614-c67f-4178-858f-f48c1be9dc0d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_menunggu pembayaran</name>
+   <tag></tag>
+   <elementGuidId>08fab996-8918-4f73-9ff7-f69cb88af514</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='invoice-component']/div/div[2]/div[2]/div[2]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.info-inv-header</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ab048f31-3d03-4dda-b2f3-688d1a16ee90</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>info-inv-header</value>
+      <webElementGuid>0ae2f8db-e74e-4285-a175-c4fb41246d04</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>x-text</name>
+      <type>Main</type>
+      <value>statusText().text_payment</value>
+      <webElementGuid>cd0140a2-52f0-4913-834d-aaf30bdb8b27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>menunggu pembayaran</value>
+      <webElementGuid>6dca1508-b748-4c1a-917c-4fb3fa4bccdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;invoice-component&quot;)/div[@class=&quot;container px-2 wrapp-invoice-page&quot;]/div[@class=&quot;m-0 mb-2 row w-100&quot;]/div[@class=&quot;col-12 col-lg-8 col-xl-6 offset-lg-2 offset-xl-3 bg-invoice&quot;]/div[@class=&quot;bg-inv-header position-relative&quot;]/span[@class=&quot;info-inv-header&quot;]</value>
+      <webElementGuid>eb1c13ee-61b2-4884-863c-d05b30a83c4c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='invoice-component']/div/div[2]/div[2]/div[2]/span</value>
+      <webElementGuid>6e1d7b46-3abb-468a-8851-d4241ea6a74c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='MOHON SELESAIKAN PEMBAYARAN DALAM'])[1]/following::span[2]</value>
+      <webElementGuid>e0019b9b-928e-49e5-935c-7bf5f38600c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Subscribe'])[1]/following::span[3]</value>
+      <webElementGuid>1ac757ee-937c-4ffb-9e6b-dd6404d24bd8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unduh QR Code'])[1]/preceding::span[3]</value>
+      <webElementGuid>f807f476-acf1-45e1-bb1b-01e95e319f51</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='menunggu pembayaran']/parent::*</value>
+      <webElementGuid>2ba425e6-7611-4d56-bee8-182a61803aff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/span</value>
+      <webElementGuid>b4e9c57f-2946-473c-a61f-716447829f25</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'menunggu pembayaran' or . = 'menunggu pembayaran')]</value>
+      <webElementGuid>93c9aaf4-37f4-4787-aaba-02586e117775</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

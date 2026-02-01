@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span</name>
+   <tag></tag>
+   <elementGuidId>1e71abeb-9a32-494d-9437-b385336ea1b0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//label[@id='01J5JR1ZFENAAK45VS96CJZ2EQ']/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#01J5JR1ZFENAAK45VS96CJZ2EQ > span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d7faff78-c7ad-43b4-9a0b-6a886b1d88ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;01J5JR1ZFENAAK45VS96CJZ2EQ&quot;)/span[1]</value>
+      <webElementGuid>f5f5a783-4ed4-4f61-9444-be2cc3448877</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//label[@id='01J5JR1ZFENAAK45VS96CJZ2EQ']/span</value>
+      <webElementGuid>e3bcb334-723a-40b4-b05e-ba9d23222ec8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ewallet'])[1]/following::span[1]</value>
+      <webElementGuid>3fa356e9-ea2b-487d-9cf7-2aa0f7e6360b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tidak Tersedia'])[2]/following::span[2]</value>
+      <webElementGuid>c91365bc-bcad-4199-96d3-1956667d75d1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SHOPEEPAY'])[1]/preceding::span[1]</value>
+      <webElementGuid>b357f653-3872-43d7-be40-8a77e518b16a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rp. 3.315'])[1]/preceding::span[2]</value>
+      <webElementGuid>a6debf08-f966-4c5a-b91a-6454def89927</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[7]/div/div/div/div/label/span</value>
+      <webElementGuid>e0c31afb-a02b-45f6-a815-5fdc92fce472</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

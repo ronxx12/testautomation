@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Cek Status Pembayaran</name>
+   <tag></tag>
+   <elementGuidId>cf27ac48-4670-4ce1-91b3-472e644138b0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='invoice-component']/div/div[2]/div[2]/div[3]/div[2]/a[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.mb-3.btn.btn-sm.btn-order.fullwidth</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>6e265a45-4872-419c-97a2-8ff4d34091c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://www.ditusi.co.id/invoice/D2C-202601215225983201</value>
+      <webElementGuid>913e2b77-6524-4e3c-a14f-0418391e3bcb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mb-3 btn btn-sm btn-order fullwidth</value>
+      <webElementGuid>10679320-7044-4542-b84a-644d6cfba185</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Cek Status Pembayaran</value>
+      <webElementGuid>fb639d01-e79a-49a9-8f0f-8b63b59fc893</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;invoice-component&quot;)/div[@class=&quot;container px-2 wrapp-invoice-page&quot;]/div[@class=&quot;m-0 mb-2 row w-100&quot;]/div[@class=&quot;col-12 col-lg-8 col-xl-6 offset-lg-2 offset-xl-3 bg-invoice&quot;]/div[@class=&quot;inv-body&quot;]/div[@class=&quot;button-action-invoice&quot;]/a[@class=&quot;mb-3 btn btn-sm btn-order fullwidth&quot;]</value>
+      <webElementGuid>9e6a3c51-a218-465d-80a3-9a9064d65b6b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='invoice-component']/div/div[2]/div[2]/div[3]/div[2]/a[3]</value>
+      <webElementGuid>194216fa-24fd-4fef-93f8-0a9b1264b072</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Cek Status Pembayaran')]</value>
+      <webElementGuid>3109d5d8-2600-4ced-a635-8b6d733b33e5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Belanja Lagi'])[1]/following::a[1]</value>
+      <webElementGuid>7c42afa2-5378-4242-9d36-04724c5397b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hubungi Kami'])[1]/following::a[2]</value>
+      <webElementGuid>27ddd2c9-472c-409c-8c53-22882e294603</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ikuti Info Promo Terupdate Disini!'])[1]/preceding::a[1]</value>
+      <webElementGuid>143369e9-cca2-4dee-a3f3-085488cd0d62</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Cek Status Pembayaran']/parent::*</value>
+      <webElementGuid>7366c2fb-f7e9-4ef7-a7b4-4177ef85ebb6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://www.ditusi.co.id/invoice/D2C-202601215225983201')]</value>
+      <webElementGuid>483e36f8-89bb-423a-babe-e69a3f264a1b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a[3]</value>
+      <webElementGuid>29a01fe7-1059-4c60-b7a9-92ef2f3ce55e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://www.ditusi.co.id/invoice/D2C-202601215225983201' and (text() = ' Cek Status Pembayaran' or . = ' Cek Status Pembayaran')]</value>
+      <webElementGuid>60f47155-f9e4-4096-8fae-e80e6f2c5f69</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_BELI SEKARANG</name>
+   <tag></tag>
+   <elementGuidId>d853401b-9810-4bed-8f07-e9df13c9bbee</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btn-order-now']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btn-order-now</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d0421617-1f41-4070-bfef-fc84c92f4c3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>bc4264b8-52a6-422e-aa63-e0aa8533fd3e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-order btn-sm flex-fill ms-1</value>
+      <webElementGuid>11bed8ee-3f40-42e9-902c-0b1812ceac2e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btn-order-now</value>
+      <webElementGuid>528d3f29-219c-42d1-9843-76a7ab19da60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    BELI SEKARANG
+                </value>
+      <webElementGuid>0cc9d4e8-cdd2-4354-b4c9-a04e1281c21b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btn-order-now&quot;)</value>
+      <webElementGuid>b5069b02-d43c-4926-8b5d-aa72f167769f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btn-order-now']</value>
+      <webElementGuid>32f79d08-8879-4f2d-8b99-324487edca0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='konfirmasi-pembayaran']/div/div/div[3]/button[2]</value>
+      <webElementGuid>b4301caf-d0d9-4ab7-83d1-63af4950b020</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='BATAL'])[1]/following::button[1]</value>
+      <webElementGuid>4b3ae2e1-d902-4c08-8d52-3dd97a31a210</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='reset PIN'])[1]/following::button[2]</value>
+      <webElementGuid>03383e01-f5cc-4242-b535-a285b517301c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='UPGRADE AKUN DITUSI KAMU!'])[1]/preceding::button[1]</value>
+      <webElementGuid>069acffb-685d-485e-b8d8-34994fc24305</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dan bergabung menjadi'])[1]/preceding::button[1]</value>
+      <webElementGuid>61793a4d-7d19-44d1-b2dd-2bde5db45825</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='BELI SEKARANG']/parent::*</value>
+      <webElementGuid>dc906853-329f-4e8f-b257-d0749077617e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>7126793c-4498-4aca-8df0-d757673e1b5c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btn-order-now' and (text() = '
+                    BELI SEKARANG
+                ' or . = '
+                    BELI SEKARANG
+                ')]</value>
+      <webElementGuid>b03d1184-6b89-44af-aad5-718f5045c292</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

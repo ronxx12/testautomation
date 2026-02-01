@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Top Up Best Sellers_p-0 mb-0 product-thumb card-body</name>
+   <tag></tag>
+   <elementGuidId>fef3499e-65d6-4ab7-9cac-bf7efa9230f1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='postWrap-01J5JS551X3X6Z8QTBNF9WG47Z']/div[2]/a/div[2]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.p-0.mb-0.product-thumb.card-body</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b9632db3-d440-45a0-911a-e8ee8b98f952</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>p-0 mb-0 product-thumb card-body</value>
+      <webElementGuid>5c0023cf-a270-4b67-ae20-c63fdb669c2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;postWrap-01J5JS551X3X6Z8QTBNF9WG47Z&quot;)/div[@class=&quot;p-2 col-4 col-md-3 col-lg-2 pst has-child&quot;]/a[1]/div[@class=&quot;p-2 pst-wrap h-100&quot;]/div[@class=&quot;p-0 mb-0 product-thumb card-body&quot;]</value>
+      <webElementGuid>e40ee700-2c6e-43cc-9dfb-38cd4978c720</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='postWrap-01J5JS551X3X6Z8QTBNF9WG47Z']/div[2]/a/div[2]/div</value>
+      <webElementGuid>7d7f3129-f4bd-43a3-9a77-39e0927db398</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Top Up Best Sellers'])[2]/following::div[5]</value>
+      <webElementGuid>adeb2a15-4dbc-4f4a-b2a2-b314ead68493</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Top Up Game Lain'])[1]/following::div[8]</value>
+      <webElementGuid>07865330-6b40-477d-b1fe-491cf99816ee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tampilkan Semua'])[1]/preceding::div[135]</value>
+      <webElementGuid>1ecf695b-8531-4daa-ab6c-d8a10c80555c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Top Up Baru Rilis'])[2]/preceding::div[135]</value>
+      <webElementGuid>422b9586-fceb-44ed-bfce-61304a222366</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a/div[2]/div</value>
+      <webElementGuid>b33436d7-18ca-443f-a5ea-b1ea47bb343d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
